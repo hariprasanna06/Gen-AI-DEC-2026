@@ -1,0 +1,22 @@
+{
+    "manifest_version": 3,
+    "name": "BrowseFlow OS",
+    "version": "1.0.0",
+    "description": "Your browser. Your workspace. Simplified.",
+    "permissions": [
+        "storage",
+        "tabs",
+        "tabGroups"
+    ],
+    "optional_permissions": [
+        "history"
+    ],
+    "background": {
+        "service_worker": "background.js",
+        "type": "module"
+    },
+    "action": {
+        "default_title": "BrowseFlow OS",
+        "default_popup": "popup.html"
+    }
+}
